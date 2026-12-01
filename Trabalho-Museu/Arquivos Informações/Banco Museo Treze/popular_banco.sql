@@ -15,7 +15,7 @@ SET NAMES utf8mb4;
 DROP TEMPORARY TABLE IF EXISTS tmp_json;
 CREATE TEMPORARY TABLE tmp_json (conteudo LONGTEXT);
 
-LOAD DATA LOCAL INFILE 'Aulas\Aula-15_TrabalhoEstensionista\Arquivos Informações\Banco Museo Treze\dados_museu.json'
+LOAD DATA LOCAL INFILE 'misc/dados_museu.json'
 INTO TABLE tmp_json
 CHARACTER SET utf8mb4
 FIELDS TERMINATED BY '<<sem_separador>>' ESCAPED BY ''
